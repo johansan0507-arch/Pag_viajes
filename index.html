@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-width=1.0">
+    <title>ADVENTURE | Viajes con Alma</title>
+    <!-- Enlace a la hoja de estilos externa -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Sugerencia de fuentes web (Google Fonts) para acercarnos a tu diseño -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="icon" type="image/png" href="img/favicon.png.jpg">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- ================= ENCABEZADO Y NAVEGACIÓN ================= -->
+    <header class="header">
+        <div class="logo-container">
+            <div class="logo-icon"></div> <!-- Aquí puede ir un SVG o icono -->
+            <div class="logo-text">
+                <strong>ADVENTURE</strong>
+                <span>· VIAJES CON ALMA</span>
+            </div>
+        </div>
+
+        <div class="mobile-menu-btn" id="mobile-menu-btn">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <nav class="navbar" id="navbar">
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#destinos">Destinos</a></li>
+                <li><a href="#galeria">Galería</a></li>
+                <li><a href="#resenas">Reseñas</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+
+        <a href="#contacto" class="btn btn-outline">Cuéntanos tu idea</a>
+    </header>
+
+    <main>
+        <!-- ================= SECCIÓN INICIO (CARRUSEL DE FONDO) ================= -->
+        <section id="inicio" class="hero-section">
+            <!-- Contenedor para las imágenes de fondo que rotarán con CSS -->
+            <div class="hero-slider">
+                <div class="slide slide-1"></div>
+                <div class="slide slide-2"></div>
+                <div class="slide slide-3"></div>
+            </div>
+
+            <div class="hero-content">
+                <span class="badge">VERANO | OTOÑO</span>
+                <h1>Viaja lejos.<br><em>Vuelve distinto.</em></h1>
+                <p>Diseñamos viajes con la mezcla exacta de asombro, calma y pequeños momentos que se quedan contigo.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#destinos" class="btn btn-primary">Explorar viajes ↘</a>
+                    <a href="#contacto" class="btn btn-outline-light">Hablar con un experto ⌂</a>
+                </div>
+            </div>
+
+            <!-- Información del destino actual en el carrusel -->
+            <div class="hero-destination-info">
+                <h3>Grecia<br>Cícladas</h3>
+                <p>Un paisaje que cambia la forma de mirar.</p>
+            </div>
+        </section>
+
+        <!-- ================= SECCIÓN FILOSOFÍA Y ESTADÍSTICAS ================= -->
+        <section id="filosofia" class="philosophy-section">
+            <div class="philosophy-content">
+                <div class="philosophy-header">
+                    <span class="section-subtitle">LA MANERA AVENTURA</span>
+                    <h2>No vendemos<br>escapadas.<br><em>Abrimos capítulos.</em></h2>
+                </div>
+
+                <div class="philosophy-text">
+                    <p>Creemos en los viajes que tienen textura: una conversación inesperada, una mesa compartida, el
+                        silencio exacto frente a un paisaje.</p>
+                    <a href="#" class="link-arrow">Conoce nuestra forma de viajar →</a>
+                </div>
+            </div>
+
+            <div class="stats-container">
+                <div class="stat-item">
+                    <span class="stat-number">14</span>
+                    <span class="stat-label">AÑOS CREANDO RUTAS</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">38</span>
+                    <span class="stat-label">PAÍSES RECORRIDOS</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">4,9/5</span>
+                    <span class="stat-label">HISTORIAS COMPARTIDAS</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= SECCIÓN DESTINOS (PAQUETES) ================= -->
+        <section id="destinos" class="destinations-section">
+            <div class="section-header-flex">
+                <div>
+                    <span class="section-subtitle">DESTINOS / PAQUETES</span>
+                    <h2>Elige el comienzo<br><em>de tu próxima historia.</em></h2>
+                    <p>Rutas trazadas con intención, alojamientos con carácter y espacio para que el viaje también te
+                        sorprenda.</p>
+                </div>
+                <a href="#" class="link-arrow">Ver todos los destinos →</a>
+            </div>
+
+            <div class="destinations-grid">
+                <!-- Paquete 1 -->
+                <article class="destination-card">
+                    <img src="img/destino-yucatan.jpg" alt="Cenote en Yucatán" loading="lazy">
+                    <div class="card-content">
+                        <span class="badge">EL MÁS ELEGIDO</span>
+                        <h3>Rituales de Yucatán</h3>
+                        <p>Cenotes secretos, cocina de mercado y noches que huelen a copal.</p>
+                        <div class="card-footer">
+                            <span class="duration">⏱ 8 días - 7 noches</span>
+                            <span class="price">Desde 1.890 €</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Paquete 2 -->
+                <article class="destination-card">
+                    <img src="img/destino-cicldas.jpg" alt="Grecia Cícladas" loading="lazy">
+                    <div class="card-content">
+                        <span class="badge">MAR & CALMA</span>
+                        <h3>Cícladas sin prisa</h3>
+                        <p>Tres islas, una vela al atardecer y tiempo para perderse.</p>
+                        <div class="card-footer">
+                            <span class="duration">⏱ 10 días - 9 noches</span>
+                            <span class="price">Desde 2.340 €</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Paquete 3 -->
+                <article class="destination-card">
+                    <img src="img/destino-patagonia.jpg" alt="Glaciares en Patagonia" loading="lazy">
+                    <div class="card-content">
+                        <span class="badge">EXPEDICIÓN</span>
+                        <h3>Patagonia esencial</h3>
+                        <p>Glaciares, senderos de viento y la inmensidad como compañera.</p>
+                        <div class="card-footer">
+                            <span class="duration">⏱ 12 días - 11 noches</span>
+                            <span class="price">Desde 2.760 €</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ================= SECCIÓN GALERÍA ================= -->
+        <section id="galeria" class="gallery-section">
+            <span class="section-subtitle">CUADERNO DE VIAJE</span>
+            <h2>Una mirada basta<br><em>para empezar.</em></h2>
+            <p>Postales de quienes ya se fueron. Haz clic en cualquiera y déjate llevar un poco más lejos.</p>
+
+            <!-- Dentro de tu sección de galería -->
+
+            <div class="gallery-grid">
+                <div class="img-window">
+                    <img src="img/galeria1.jpg" alt="Tranvía" class="parallax-item" loading="lazy">
+                </div>
+                <div class="img-window">
+                    <img src="img/galeria2.jpg" alt="Terrazas" class="parallax-item" loading="lazy">
+                </div>
+                <div class="img-window">
+                    <img src="img/galeria3.jpg" alt="Puerta azul" class="parallax-item" loading="lazy">
+                </div>
+                <div class="img-window">
+                    <img src="img/galeria4.jpg" alt="Cala cristalina" class="parallax-item" loading="lazy">
+                </div>
+                <div class="img-window">
+                    <img src="img/galeria5.jpg" alt="Cenote" class="parallax-item" loading="lazy">
+                </div>
+                <div class="img-window">
+                    <img src="img/galeria6.jpg" alt="Vista al mar" class="parallax-item" loading="lazy">
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ================= SECCIÓN RESEÑAS ================= -->
+        <!-- ================= SECCIÓN RESEÑAS ================= -->
+        <section id="resenas" class="reviews-section">
+            <div class="section-header-center">
+                <span class="section-subtitle">LO QUE DICEN DE NOSOTROS</span>
+                <h2>Historias que <em>inspiran.</em></h2>
+            </div>
+
+            <div class="reviews-grid">
+                <!-- Reseña 1 -->
+                <div class="review-card">
+                    <div class="review-text">"El viaje a las Cícladas fue una experiencia transformadora. Todo estaba
+                        planeado al detalle pero dejaba espacio para la sorpresa. Increíble."</div>
+                    <div class="review-author">
+                        <strong>María Fernanda</strong>
+                        <span>Viajera a Grecia</span>
+                    </div>
+                </div>
+                <!-- Reseña 2 -->
+                <div class="review-card">
+                    <div class="review-text">"Nunca había sentido una conexión tan real con un lugar. Los cenotes en
+                        Yucatán y la guía local fueron de otro mundo."</div>
+                    <div class="review-author">
+                        <strong>Carlos Ruiz</strong>
+                        <span>Viajero a México</span>
+                    </div>
+                </div>
+                <!-- Reseña 3 -->
+                <div class="review-card">
+                    <div class="review-text">"La Patagonia siempre fue mi sueño, pero Aventura Global lo hizo superar
+                        cualquier expectativa. Los alojamientos tenían un encanto único."</div>
+                    <div class="review-author">
+                        <strong>Laura Gómez</strong>
+                        <span>Viajera a Argentina</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= SECCIÓN CONTACTO ================= -->
+        <section id="contacto" class="contact-section">
+            <div class="contact-container">
+                <!-- Información de Contacto con tus datos -->
+                <div class="contact-info">
+                    <span class="section-subtitle">EMPIEZA TU VIAJE</span>
+                    <h2>Hablemos de tu<br><em>próximo destino.</em></h2>
+                    <p>Déjanos tus datos o escríbenos directamente. Estamos listos para diseñar tu próximo capítulo.</p>
+
+                    <div class="contact-details">
+                        <p><strong>Asesor Principal:</strong> Johan Sánchez</p>
+                        <p><strong>Desarrollo:</strong> ADSO - SENA</p>
+                        <p><strong>Ubicación:</strong> Bucaramanga, Santander, Colombia</p>
+                        <p><strong>Email:</strong> contacto@adventure.com</p>
+                    </div>
+                </div>
+
+                <!-- Formulario -->
+                <form class="contact-form">
+                    <div class="form-group">
+                        <label for="nombre">Nombre completo</label>
+                        <input type="text" id="nombre" placeholder="Ej. Ana Martínez" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Correo electrónico</label>
+                        <input type="email" id="email" placeholder="ana@correo.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="mensaje">Cuéntanos tu idea de viaje</label>
+                        <textarea id="mensaje" rows="4" placeholder="Me gustaría viajar a..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary"
+                        style="border: none; cursor: pointer; font-family: var(--font-sans);">Enviar mensaje</button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ================= PIE DE PÁGINA ================= -->
+    <footer class="footer">
+        <p>&copy; 2026 Aventura Global. Todos los derechos reservados.</p>
+    </footer>
+    <!-- ================= LIBRERÍAS GSAP ================= -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
